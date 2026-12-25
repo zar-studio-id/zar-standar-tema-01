@@ -247,7 +247,7 @@
   setInterval(cdTick, 1000);
 
   // RSVP & Ucapan (demoMode: true = simulasi lokal, false = SheetDB real-time)
-  const STORE = "zar_standar_repo_wishes_v1";
+  const STORE = "zar_standar_repo_wishes_v2";
   const isDemo = Boolean(cfg.demoMode);
   let wishes = [];
   try {

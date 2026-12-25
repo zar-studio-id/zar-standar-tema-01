@@ -18,25 +18,25 @@ window.STANDAR_CONFIG = {
   demoMode: true,
 
   couple: {
-    monogram: "D&A",
-    shortTitle: "Dimas & Alya",
+    monogram: "P&W",
+    shortTitle: "Pria & Wanita",
     dateDisplay: "18 . 07 . 2027",
     targetDateISO: "2027-07-18T09:00:00+07:00",
     coverPhoto: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
     saveDatePhoto: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80",
     closingPhoto: "https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=800&q=80",
     bride: {
-      nick: "Alya",
-      fullName: "Alya Rahma Putri",
-      childOrder: "Putri Pertama dari Bapak Santoso & Ibu Dewi",
-      instagram: "@alyarahma",
+      nick: "Nama Wanita",
+      fullName: "Nama Lengkap Mempelai Wanita",
+      childOrder: "Putri dari Bapak Nama Ayah & Ibu Nama Ibu",
+      instagram: "@instagram_wanita",
       photo: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=700&q=80"
     },
     groom: {
-      nick: "Dimas",
-      fullName: "Dimas Arya Saputra",
-      childOrder: "Putra Kedua dari Bapak Widodo & Ibu Rina",
-      instagram: "@dimasarya",
+      nick: "Nama Pria",
+      fullName: "Nama Lengkap Mempelai Pria",
+      childOrder: "Putra dari Bapak Nama Ayah & Ibu Nama Ibu",
+      instagram: "@instagram_pria",
       photo: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80"
     }
   },
@@ -62,8 +62,8 @@ window.STANDAR_CONFIG = {
       dateNum: "18",
       monthYear: "Juli 2027",
       time: "09:00 WIB - Selesai",
-      venue: "Gedung Serbaguna Bandar Lampung",
-      address: "Jl. Jend. Sudirman, Bandar Lampung, Lampung",
+      venue: "Nama Gedung / Lokasi Acara",
+      address: "Alamat Lengkap Lokasi Acara",
       mapUrl: "https://maps.google.com/?q=Bandar+Lampung"
     },
     {
@@ -72,8 +72,8 @@ window.STANDAR_CONFIG = {
       dateNum: "18",
       monthYear: "Juli 2027",
       time: "11:00 WIB - Selesai",
-      venue: "Gedung Serbaguna Bandar Lampung",
-      address: "Jl. Jend. Sudirman, Bandar Lampung, Lampung",
+      venue: "Nama Gedung / Lokasi Acara",
+      address: "Alamat Lengkap Lokasi Acara",
       mapUrl: "https://maps.google.com/?q=Bandar+Lampung"
     }
   ],
@@ -96,14 +96,14 @@ window.STANDAR_CONFIG = {
   ],
 
   gifts: [
-    { bank: "BCA", accountNumber: "1234567890", accountName: "Dimas Arya Saputra" },
-    { bank: "DANA", accountNumber: "085709141350", accountName: "Alya Rahma Putri" }
+    { bank: "Nama Bank / E-Wallet 1", accountNumber: "Contoh Nomor Rekening", accountName: "Nama Pemilik Rekening" },
+    { bank: "Nama Bank / E-Wallet 2", accountNumber: "Contoh Nomor Rekening", accountName: "Nama Pemilik Rekening" }
   ],
 
   shippingGift: {
-    recipient: "Dimas Arya Saputra",
-    phone: "085709141350",
-    address: "Bandar Lampung, Lampung (Contoh Alamat Klien)"
+    recipient: "Nama Penerima Kado",
+    phone: "Contoh Nomor WhatsApp",
+    address: "Contoh Alamat Lengkap Pengiriman Kado"
   },
 
   rsvpEndpoint: "https://sheetdb.io/api/v1/7t3g53jyyqrte",
@@ -112,7 +112,7 @@ window.STANDAR_CONFIG = {
     {
       name: "ZAR STUDIO",
       attendance: "Hadir",
-      message: "Selamat menempuh hidup baru Dimas & Alya. Semoga sakinah, mawaddah, warahmah!",
+      message: "Selamat menempuh hidup baru. Semoga sakinah, mawaddah, warahmah!",
       time: "Baru saja"
     }
   ]
